@@ -1,0 +1,52 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Common", "Common\Common.csproj", "{F47D090F-B649-4ECC-BF19-9451AEA814AB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Infra.RabbitMQ", "Infra.RabbitMQ\Infra.RabbitMQ.csproj", "{14114A7F-9E9D-4978-984A-4E28230CF520}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microservico.Autenticacao", "Microservico.Autenticacao\Microservico.Autenticacao.csproj", "{694137B0-25C7-4189-99FC-6FD5C71D8AC2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microservico.Estoque", "Microservico.Estoque\Microservico.Estoque.csproj", "{BF58D789-6467-47EA-A0BA-C7FB93372F41}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microservico.Vendas", "Microservico.Vendas\Microservico.Vendas.csproj", "{FE3A0962-CABE-4AD7-88BB-0CF71AD428A8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Api.Gateway", "Api.Gateway\Api.Gateway.csproj", "{DB52728B-686B-4C65-BF3B-6F8104E5AF20}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F47D090F-B649-4ECC-BF19-9451AEA814AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F47D090F-B649-4ECC-BF19-9451AEA814AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F47D090F-B649-4ECC-BF19-9451AEA814AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F47D090F-B649-4ECC-BF19-9451AEA814AB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{14114A7F-9E9D-4978-984A-4E28230CF520}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{14114A7F-9E9D-4978-984A-4E28230CF520}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{14114A7F-9E9D-4978-984A-4E28230CF520}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{14114A7F-9E9D-4978-984A-4E28230CF520}.Release|Any CPU.Build.0 = Release|Any CPU
+		{694137B0-25C7-4189-99FC-6FD5C71D8AC2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{694137B0-25C7-4189-99FC-6FD5C71D8AC2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{694137B0-25C7-4189-99FC-6FD5C71D8AC2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{694137B0-25C7-4189-99FC-6FD5C71D8AC2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF58D789-6467-47EA-A0BA-C7FB93372F41}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF58D789-6467-47EA-A0BA-C7FB93372F41}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF58D789-6467-47EA-A0BA-C7FB93372F41}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF58D789-6467-47EA-A0BA-C7FB93372F41}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FE3A0962-CABE-4AD7-88BB-0CF71AD428A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE3A0962-CABE-4AD7-88BB-0CF71AD428A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE3A0962-CABE-4AD7-88BB-0CF71AD428A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE3A0962-CABE-4AD7-88BB-0CF71AD428A8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DB52728B-686B-4C65-BF3B-6F8104E5AF20}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DB52728B-686B-4C65-BF3B-6F8104E5AF20}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DB52728B-686B-4C65-BF3B-6F8104E5AF20}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DB52728B-686B-4C65-BF3B-6F8104E5AF20}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
